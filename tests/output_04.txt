@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_04.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    108
+Characters (no spaces):       89
+Alphabetic Words:             20
+Numeric Tokens:                0
+Sentences:                     3
+Avg. Sentence Length:       6.67 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          26
+Flesch Reading Ease:       90.09 / 100 (Very Easy)
+Flesch-Kincaid Grade:       2.35
+Unique Words:                 18
+Vocabulary Richness (TTR): 90.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    waited (2), left (1), maybe (1), sure (1), tomorrow (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: 0 (NEUTRAL).

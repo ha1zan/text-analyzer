@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_06.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    134
+Characters (no spaces):      108
+Alphabetic Words:             27
+Numeric Tokens:                0
+Sentences:                     4
+Avg. Sentence Length:       6.75 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          32
+Flesch Reading Ease:       99.72 / 100 (Very Easy)
+Flesch-Kincaid Grade:       1.03
+Unique Words:                 20
+Vocabulary Richness (TTR): 74.07%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    food (1), good (1), great (1), liked (1), movie (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "not rude" (+1, negated), "no problem" (+1, negated)
+Negative Signals: "not good" (-1, negated), "never liked" (-1, negated), "hardly great" (-1, negated)
+Net Sentiment Score: -1 (NEGATIVE).

@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_12.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):     69
+Characters (no spaces):       58
+Alphabetic Words:             12
+Numeric Tokens:                0
+Sentences:                     1
+Avg. Sentence Length:      12.00 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          18
+Flesch Reading Ease:       67.76 / 100 (Standard)
+Flesch-Kincaid Grade:       6.79
+Unique Words:                 12
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    contains (1), ending (1), one (1), punctuation (1), sentence (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: 0 (NEUTRAL).

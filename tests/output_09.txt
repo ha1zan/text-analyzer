@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_09.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    422
+Characters (no spaces):      342
+Alphabetic Words:             78
+Numeric Tokens:                3 (45, 4.5, 5)
+Sentences:                     7
+Avg. Sentence Length:      11.14 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:         110
+Flesch Reading Ease:       76.22 / 100 (Fairly Easy)
+Flesch-Kincaid Grade:       5.40
+Unique Words:                 58
+Vocabulary Richness (TTR): 74.36%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    small (2), ago (1), apartment (1), arrived (1), battery (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "love" (+1), "fast" (+1), "easy" (+1), "great" (+1), "helpful" (+1), "good" (+1), "recommend" (+1)
+Negative Signals: "not happy" (-1, negated), "slow" (-1), "damaged" (-1)
+Net Sentiment Score: +4 (POSITIVE).

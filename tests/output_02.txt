@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_02.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    195
+Characters (no spaces):      162
+Alphabetic Words:             33
+Numeric Tokens:                1 (5)
+Sentences:                     4
+Avg. Sentence Length:       8.25 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          48
+Flesch Reading Ease:       75.41 / 100 (Fairly Easy)
+Flesch-Kincaid Grade:       4.79
+Unique Words:                 31
+Vocabulary Richness (TTR): 93.94%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    arrived (1), brown (1), budgets (1), discussed (1), everyone (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: 0 (NEUTRAL).

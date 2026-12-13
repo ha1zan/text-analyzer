@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_10.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    131
+Characters (no spaces):      105
+Alphabetic Words:             27
+Numeric Tokens:                0
+Sentences:                     3
+Avg. Sentence Length:       9.00 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          34
+Flesch Reading Ease:       91.17 / 100 (Very Easy)
+Flesch-Kincaid Grade:       2.78
+Unique Words:                 15
+Vocabulary Richness (TTR): 55.56%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    brown (3), fox (3), quick (3), dog (2), lazy (2)
+Top 2-Grams:  "brown fox" (3), "quick brown" (3), "lazy dog" (2)
+Top 3-Grams:  "quick brown fox" (3)
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: 0 (NEUTRAL).

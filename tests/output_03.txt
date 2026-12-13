@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_03.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    122
+Characters (no spaces):      101
+Alphabetic Words:             17
+Numeric Tokens:                5 (2.5, 3.14, 1,000.50, 2.0, 10.99)
+Sentences:                     4
+Avg. Sentence Length:       4.25 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          22
+Flesch Reading Ease:       93.04 / 100 (Very Easy)
+Flesch-Kincaid Grade:       1.34
+Unique Words:                 16
+Vocabulary Richness (TTR): 94.12%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    costs (1), dollars (1), enough (1), month (1), per (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: 0 (NEUTRAL).

@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_13.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    120
+Characters (no spaces):       98
+Alphabetic Words:             23
+Numeric Tokens:                0
+Sentences:                     3
+Avg. Sentence Length:       7.67 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          28
+Flesch Reading Ease:       96.06 / 100 (Very Easy)
+Flesch-Kincaid Grade:       1.77
+Unique Words:                 23
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    bad (1), complain (1), fact (1), sad (1), unhappy (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "don't worry" (+1, negated), "can't complain" (+1, negated), "won't be sad" (+1, negated), "isn't bad" (+1, negated), "wasn't unhappy" (+1, negated)
+Negative Signals: None
+Net Sentiment Score: +5 (POSITIVE).

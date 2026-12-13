@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_07.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):     94
+Characters (no spaces):       75
+Alphabetic Words:             20
+Numeric Tokens:                0
+Sentences:                     3
+Avg. Sentence Length:       6.67 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          27
+Flesch Reading Ease:       85.86 / 100 (Easy)
+Flesch-Kincaid Grade:       2.94
+Unique Words:                 17
+Vocabulary Richness (TTR): 85.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    happy (2), proud (1), really (1), today (1), truly (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "happy" (+1), "proud" (+1)
+Negative Signals: "not very happy" (-1, negated)
+Net Sentiment Score: +1 (POSITIVE).

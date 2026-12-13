@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_01.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    130
+Characters (no spaces):      107
+Alphabetic Words:             23
+Numeric Tokens:                1 (2.5)
+Sentences:                     3
+Avg. Sentence Length:       7.67 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          29
+Flesch Reading Ease:       92.38 / 100 (Very Easy)
+Flesch-Kincaid Grade:       2.28
+Unique Words:                 16
+Vocabulary Richness (TTR): 69.57%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    clear (2), plan (2), budget (1), final (1), million (1)
+Top 2-Grams:  "plan clear" (2)
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "clear" (+1), "clear" (+1), "not worried" (+1, negated)
+Negative Signals: None
+Net Sentiment Score: +3 (POSITIVE).

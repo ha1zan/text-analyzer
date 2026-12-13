@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_05.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    130
+Characters (no spaces):      111
+Alphabetic Words:             20
+Numeric Tokens:                0
+Sentences:                     7
+Avg. Sentence Length:       2.86 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:          26
+Flesch Reading Ease:       93.96 / 100 (Very Easy)
+Flesch-Kincaid Grade:       0.86
+Unique Words:                 19
+Vocabulary Richness (TTR): 95.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    answered (1), asked (1), end (1), night (1), nobody (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: 0 (NEUTRAL).

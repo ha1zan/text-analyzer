@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: input_14.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):    403
+Characters (no spaces):      368
+Alphabetic Words:             36
+Numeric Tokens:                0
+Sentences:                     2
+Avg. Sentence Length:      18.00 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:         131
+Flesch Reading Ease:       -119.28 / 100 (Very Difficult)
+Flesch-Kincaid Grade:      34.37
+Unique Words:                 36
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    acknowledge (1), belief (1), cognitive (1), collaboration (1), considerable (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: 0 (NEUTRAL).
