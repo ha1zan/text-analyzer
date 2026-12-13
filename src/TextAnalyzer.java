@@ -19,8 +19,7 @@ public class TextAnalyzer {
             return new HashSet<>();
         }
     }
-
-    // ---------- 2. Sentences ----------
+    
     static boolean isAbbreviation(String text, int dotPos) {
         int start = dotPos;
         while (start > 0 && !Character.isWhitespace(text.charAt(start - 1))) start--;
@@ -37,14 +36,14 @@ public class TextAnalyzer {
         for (int i = 0; i < text.length(); i++) {
             char c = text.charAt(i);
             if (c != '.' && c != '!' && c != '?') continue;
-            int end = i + 1;                                   // skip a closing quote: "Stop!"
+            int end = i + 1;                                   
             while (end < text.length() && "\"')".indexOf(text.charAt(end)) >= 0) end++;
-            int next = end;                                    // first letter of the next sentence
+            int next = end;                                   
             while (next < text.length() && Character.isWhitespace(text.charAt(next))) next++;
 
-            if (end < text.length() && next == end) continue;                    // no space after: 2.5, U.S., ...
-            if (c == '.' && i > 0 && text.charAt(i - 1) == '.') continue;        // end of an ellipsis
-            if (c == '.' && isAbbreviation(text, i)) continue;                   // Dr. Mr. e.g.
+            if (end < text.length() && next == end) continue;                   
+            if (c == '.' && i > 0 && text.charAt(i - 1) == '.') continue;        
+            if (c == '.' && isAbbreviation(text, i)) continue;                 
             if (next < text.length() && Character.isLowerCase(text.charAt(next))) continue;
             sentences.add(text.substring(start, end).trim());
             start = end;
@@ -52,9 +51,8 @@ public class TextAnalyzer {
         if (!text.substring(start).trim().isEmpty()) sentences.add(text.substring(start).trim());
         return sentences;
     }
-
-    // ---------- 3. Words ----------
-    static String cleanWord(String s) {                        // "(Sure.)" -> "Sure"
+    
+    static String cleanWord(String s) {                      
         int start = 0, end = s.length();
         while (start < end && !Character.isLetterOrDigit(s.charAt(start))) start++;
         while (end > start && !Character.isLetterOrDigit(s.charAt(end - 1))) end--;
@@ -93,24 +91,23 @@ public class TextAnalyzer {
         return best;
     }
 
-    // ---------- 4. Syllables and readability ----------
     static boolean isVowel(char c) { return "aeiouy".indexOf(c) >= 0; }
 
     static int countSyllables(String word) {
         int count = 0;
-        for (int i = 0; i < word.length(); i++) {              // 1) count groups of vowels
+        for (int i = 0; i < word.length(); i++) {            
             if (isVowel(word.charAt(i)) && (i == 0 || !isVowel(word.charAt(i - 1)))) count++;
         }
         int n = word.length();
-        if (n > 2 && count > 1 && word.endsWith("e") && !isVowel(word.charAt(n - 2))) {   // 2) silent e, but not "table"
+        if (n > 2 && count > 1 && word.endsWith("e") && !isVowel(word.charAt(n - 2))) {  
             boolean consonantLe = word.charAt(n - 2) == 'l' && !isVowel(word.charAt(n - 3));
             if (!consonantLe) count--;
         }
-        if (n > 3 && count > 1 && word.endsWith("ed")) {       // 3) silent ed: "walked", but not "wanted"
+        if (n > 3 && count > 1 && word.endsWith("ed")) {      
             char before = word.charAt(n - 3);
             if (!isVowel(before) && before != 't' && before != 'd') count--;
         }
-        return Math.max(1, count);                             // 4) at least 1
+        return Math.max(1, count);                             
     }
 
     static int countAllSyllables(ArrayList<String> words) {
@@ -137,7 +134,6 @@ public class TextAnalyzer {
         return "Very Difficult";
     }
 
-    // ---------- 5. Keywords and phrases ----------
     static ArrayList<String> removeStopWords(ArrayList<String> words) {
         ArrayList<String> result = new ArrayList<>();
         for (String word : words) if (!stopWords.contains(word)) result.add(word);
@@ -146,7 +142,7 @@ public class TextAnalyzer {
 
     static ArrayList<String> makePhrases(ArrayList<String> sentences, int n) {
         ArrayList<String> phrases = new ArrayList<>();
-        for (String sentence : sentences) {                    // one sentence at a time: no phrase crosses a sentence end
+        for (String sentence : sentences) {                    
             ArrayList<String> words = removeStopWords(getWords(sentence));
             for (int i = 0; i + n <= words.size(); i++) {
                 phrases.add("\"" + String.join(" ", words.subList(i, i + n)) + "\"");
@@ -156,7 +152,7 @@ public class TextAnalyzer {
     }
 
     static String topItems(ArrayList<String> items, int n, int minCount) {
-        TreeMap<String, Integer> counts = new TreeMap<>();     // TreeMap: alphabetical order for equal counts
+        TreeMap<String, Integer> counts = new TreeMap<>();    
         for (String item : items) counts.put(item, counts.getOrDefault(item, 0) + 1);
         ArrayList<String> parts = new ArrayList<>();
         for (int round = 0; round < n; round++) {
@@ -168,8 +164,7 @@ public class TextAnalyzer {
         }
         return parts.isEmpty() ? "None" : String.join(", ", parts);
     }
-
-    // ---------- 6. Sentiment ----------
+    
     static boolean isNegation(String w) {
         return w.equals("not") || w.equals("never") || w.equals("no") || w.equals("hardly") || w.equals("cannot") || w.endsWith("n't");
     }
@@ -177,14 +172,14 @@ public class TextAnalyzer {
     static String sentimentSection(String text) {
         ArrayList<String> positive = new ArrayList<>(), negative = new ArrayList<>();
         int score = 0;
-        for (String sentence : splitSentences(text)) {         // a negation never jumps to the next sentence
+        for (String sentence : splitSentences(text)) {        
             ArrayList<String> words = getWords(sentence);
             for (int i = 0; i < words.size(); i++) {
                 int value = 0;
                 if (positiveWords.contains(words.get(i))) value = 1;
                 if (negativeWords.contains(words.get(i))) value = -1;
                 if (value == 0) continue;
-                int negator = -1;                              // look back up to 2 words
+                int negator = -1;                              
                 if (i >= 1 && isNegation(words.get(i - 1))) negator = i - 1;
                 else if (i >= 2 && isNegation(words.get(i - 2))) negator = i - 2;
                 String shown = words.get(i);
@@ -204,7 +199,6 @@ public class TextAnalyzer {
                 + "Net Sentiment Score: " + (score > 0 ? "+" : "") + score + " (" + label + ").\n";
     }
 
-    // ---------- 7. KWIC ----------
     static void kwic(ArrayList<String> words, String target) {
         int found = 0;
         for (int i = 0; i < words.size(); i++) {
@@ -242,7 +236,7 @@ public class TextAnalyzer {
         int sentences = splitSentences(text).size(), syllables = countAllSyllables(words);
         String s = "\n--- 2. READABILITY & VOCABULARY ---\n";
         s += row("Estimated Syllables:", syllables, "");
-        if (!words.isEmpty()) {                                // empty text: no division by zero
+        if (!words.isEmpty()) {                               
             double ease = readingEase(words.size(), sentences, syllables);
             s += row("Flesch Reading Ease:", f2(ease), " / 100 (" + readingLevel(ease) + ")");
             s += row("Flesch-Kincaid Grade:", f2(gradeLevel(words.size(), sentences, syllables)), "");
@@ -276,8 +270,7 @@ public class TextAnalyzer {
             System.out.println("Cannot save the report.");
         }
     }
-
-    // ---------- 9. Tests ----------
+    
     static void runTests() {
         int total = 0, passed = 0;
         try {
@@ -295,7 +288,6 @@ public class TextAnalyzer {
         System.out.println(total == 0 ? "No tests found. Run from the project folder." : passed + " / " + total + " tests passed");
     }
 
-    // ---------- 10. Menu ----------
     static String ask(Scanner input, String question) {
         System.out.print(question);
         return input.hasNextLine() ? input.nextLine().trim() : "0";
@@ -315,7 +307,7 @@ public class TextAnalyzer {
         Scanner input = new Scanner(System.in);
 
         String fileName = "", text = null;
-        while (text == null) {                                 // ask until the file can be read
+        while (text == null) {                                 
             fileName = ask(input, "Enter the path of the text file (0 = exit): ").replace("\"", "");
             if (fileName.equals("0")) return;
             try {
