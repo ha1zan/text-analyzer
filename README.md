@@ -2,7 +2,7 @@
 
 A Java console program that reads a text file (article, essay or review) and shows how many sentences and words it has, how easy it is to read, which words and phrases repeat, and whether the tone is positive or negative.
 
-**Author:** _Your Name_ · **Course:** _Your course_
+Author:Manapov Abduvali
 
 | Deliverable | Link |
 |---|---|
