@@ -8,7 +8,7 @@ A Java console program that reads a text file (article, essay or review) and sho
 |---|---|
 | GitHub repository | _paste link_ |
 | Presentation | _paste link_ |
-| Video | _paste link_ |
+| Video |https://drive.google.com/file/d/1l4jJ78ya-ThBldc_d8LBTTA3Hvp70V6J/view?usp=sharing|
 
 ## 1. Overview
 
