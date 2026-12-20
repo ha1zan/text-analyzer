@@ -6,8 +6,7 @@ A Java console program that reads a text file (article, essay or review) and sho
 
 | Deliverable | Link |
 |---|---|
-| GitHub repository | _paste link_ |
-| Presentation | _paste link_ |
+| GitHub repository | https://github.com/ha1zan/text-analyzer |
 | Video |https://drive.google.com/file/d/1l4jJ78ya-ThBldc_d8LBTTA3Hvp70V6J/view?usp=sharing|
 
 ## 1. Overview
